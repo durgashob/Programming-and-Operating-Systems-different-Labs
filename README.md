@@ -8,7 +8,18 @@ The practical activities provide hands-on experience with program compilation, e
 
 ## Labs Included
 
-### Lab 2 – C Libraries, Linking, and ELF Executable Structure
+### Lab 2 – Investigating Process Lifecycles and OS Interaction
+
+- Create and execute C programs.
+- Explore process creation and execution.
+- Identify Process ID (PID) and Parent Process ID (PPID).
+- Understand process exit status codes.
+- Explore user input and program control.
+- Monitor running processes using Linux commands.
+
+**Tools:** GCC, Ubuntu Linux, Linux Terminal, Nano.
+
+### Lab 2.1 – C Libraries, Linking, and ELF Executable Structure
 
 - Explore C header files and library files.
 - Understand the role of standard C libraries.
@@ -19,16 +30,6 @@ The practical activities provide hands-on experience with program compilation, e
 
 **Tools:** GCC, Linux Terminal, readelf, ldd, Nano.
 
-### Lab 3 – Investigating Process Lifecycles and OS Interaction
-
-- Create and execute C programs.
-- Explore process creation and execution.
-- Identify Process ID (PID) and Parent Process ID (PPID).
-- Understand process exit status codes.
-- Explore user input and program control.
-- Monitor running processes using Linux commands.
-
-**Tools:** GCC, Ubuntu Linux, Linux Terminal, Nano.
 
 ### Lab 3 – Data Types and OS Memory Management
 
@@ -77,6 +78,47 @@ The practical activities provide hands-on experience with program compilation, e
 - Docker
 - Git and GitHub
 
+## Repository Structure
+
+```text
+Operating-Systems-Labs/
+│
+├── Lab-02-C-Libraries/
+│   ├── procinfo.c
+│   ├── Screenshots/
+│   └── README.md
+│
+├── Lab-03-Process-Lifecycles/
+│   ├── task1_alive.c
+│   ├── task2_identity.c
+│   ├── task3_exit.c
+│   ├── task4_input.c
+│   ├── task5_control.c
+│   ├── Screenshots/
+│   └── README.md
+│
+├── Lab-03-Data-Types-Memory/
+│   ├── Lab-1/
+│   │   ├── lab3_1.c
+│   │   └── Screenshots/
+│   ├── Lab-2/
+│   │   ├── lab3_2.c
+│   │   └── Screenshots/
+│   └── README.md
+│
+├── Lab-03.1-Text-Data-Segments/
+│   ├── demo2.c
+│   ├── Screenshots/
+│   └── README.md
+│
+├── Lab-03.2-Process-Runtime-Topography/
+│   ├── demo.c
+│   ├── Screenshots/
+│   └── README.md
+│
+├── .gitignore
+└── README.md
+```
 
 ## Learning Outcomes
 
