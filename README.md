@@ -78,48 +78,6 @@ The practical activities provide hands-on experience with program compilation, e
 - Docker
 - Git and GitHub
 
-## Repository Structure
-
-```text
-Operating-Systems-Labs/
-│
-├── Lab-02-C-Libraries/
-│   ├── procinfo.c
-│   ├── Screenshots/
-│   └── README.md
-│
-├── Lab-03-Process-Lifecycles/
-│   ├── task1_alive.c
-│   ├── task2_identity.c
-│   ├── task3_exit.c
-│   ├── task4_input.c
-│   ├── task5_control.c
-│   ├── Screenshots/
-│   └── README.md
-│
-├── Lab-03-Data-Types-Memory/
-│   ├── Lab-1/
-│   │   ├── lab3_1.c
-│   │   └── Screenshots/
-│   ├── Lab-2/
-│   │   ├── lab3_2.c
-│   │   └── Screenshots/
-│   └── README.md
-│
-├── Lab-03.1-Text-Data-Segments/
-│   ├── demo2.c
-│   ├── Screenshots/
-│   └── README.md
-│
-├── Lab-03.2-Process-Runtime-Topography/
-│   ├── demo.c
-│   ├── Screenshots/
-│   └── README.md
-│
-├── .gitignore
-└── README.md
-```
-
 ## Learning Outcomes
 
 After completing these laboratory exercises, the following concepts were explored:
